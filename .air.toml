@@ -1,0 +1,21 @@
+# .air.toml
+
+root = "."
+tmp_dir = "tmp"
+
+[build]
+  # Build with .exe suffix
+  cmd = "go build -o ./tmp/app.exe ./cmd/server"
+  # Tell Air to run the .exe file
+  bin = "tmp/app.exe"
+  include_ext = ["go", "tpl", "tmpl", "html"]
+  exclude_dir = ["recording", "tmp", "testdata"]
+
+[log]
+  time = true
+
+[color]
+  main = "yellow"
+  watcher = "cyan"
+  build = "green"
+  runner = "magenta"

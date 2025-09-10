@@ -2,6 +2,9 @@ syntax = "proto3";
 
 package voip;
 
+// Go package option (replace with your module name)
+option go_package = "sip_server/voip_separate;voip_separate";
+
 // Audio streaming service
 service AudioService {
     rpc StreamAudio(stream AudioChunk) returns (stream AudioChunk);

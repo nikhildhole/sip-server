@@ -1,4 +1,4 @@
-module sip-server
+module sip_server
 
 go 1.25.1
 
@@ -6,6 +6,7 @@ require (
 	github.com/emiago/diago v0.19.0
 	github.com/emiago/sipgo v0.33.0
 	github.com/pre-history/diago v0.0.0-20250320155845-1aa92ef3de4b
+	google.golang.org/grpc v1.75.0
 )
 
 require (
@@ -22,6 +23,13 @@ require (
 	github.com/pion/srtp/v3 v3.0.6 // indirect
 	github.com/pion/transport/v3 v3.0.7 // indirect
 	github.com/zaf/g711 v1.4.0 // indirect
+	golang.org/x/net v0.41.0 // indirect
 	golang.org/x/sys v0.33.0 // indirect
+	golang.org/x/text v0.26.0 // indirect
+	google.golang.org/genproto/googleapis/rpc v0.0.0-20250707201910-8d1bb00bc6a7 // indirect
+	google.golang.org/protobuf v1.36.9 // indirect
 	gopkg.in/hraban/opus.v2 v2.0.0-20230925203106-0188a62cb302 // indirect
 )
+
+
+replace sip_server => ./
